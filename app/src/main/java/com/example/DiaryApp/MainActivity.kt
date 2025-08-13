@@ -17,8 +17,10 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
+            // 네비게이션 컨트롤러 초기화
             val navController = rememberNavController()
-                DiaryAppNavigation(navController = navController)
+            // 메인 네비게이션 설정
+            DiaryAppNavigation(navController = navController)
         }
     }
 }
